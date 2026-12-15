@@ -1,0 +1,32 @@
+No Camera Shake 1.0.0, by edelarrow
+https://github.com/edelarrow/NoCameraShake
+
+What is in this zip
+  NoCameraShake\   The plugin. Copy this folder into ChaosGate's plugins-available folder.
+  source\          The code NoCameraShake.dll was built from.
+  VERIFY.txt       This file.
+
+SHA-256
+  NoCameraShake\NoCameraShake.dll  A3112CDEB7B4BBEA81E327303BC1D47D3572110E1B834D50FC2AB9C855D1843E
+  NoCameraShake\plugin.json        D3DC9FCF671693E1316952BFB73746109C49B2DED91DEA04B8DF4F931A3CAF89
+
+NoCameraShake\plugin.json is the same file as source\NoCameraShake\plugin.json.
+
+How to check that the DLL was built from this source
+  1. Install the .NET 8 SDK or later.
+  2. Unzip this zip into a folder of its own. In that folder, next to source, clone ChaosGate's v0.8.25 tag:
+       git clone --branch v0.8.25 https://github.com/dotChaosGate/ChaosGate
+  3. In the source folder, build it:
+       dotnet build NoCameraShake -c Release
+  4. Get its hash:
+       Get-FileHash NoCameraShake\bin\Release\net8.0-windows\NoCameraShake.dll
+     It is the same as the SHA-256 above.
+
+  Instead of the clone, you can build against ChaosGate 0.8.25's framework DLL, such as the one in the framework
+  folder of a ChaosGate 0.8.25 install:
+       dotnet build NoCameraShake -c Release -p:ChaosGateFramework=<full path of ChaosGate.Framework.dll>
+
+The build is deterministic. .NET SDK 8.0.428 and 11.0 (preview) give the same bytes. Built against another ChaosGate
+version, the DLL records that framework version instead of 0.8.25, so it differs in that number and in the ID and
+timestamp worked out from its bytes, and nothing else. ChaosGate gives a plugin the framework it is running, whatever
+version the DLL records.

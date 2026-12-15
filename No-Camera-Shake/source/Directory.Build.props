@@ -1,0 +1,19 @@
+<Project>
+
+  <!-- Shared by the plugins in this repository. They build against ChaosGate's framework, taken from the first of:
+       - -p:ChaosGateFramework=<full path of ChaosGate.Framework.dll>, such as the framework folder of a ChaosGate install;
+       - -p:ChaosGateRepo=<clone of https://github.com/dotChaosGate/ChaosGate>;
+       - a ChaosGate clone next to this repository;
+       - a ChaosGate clone in Documents\GitHub\ChaosGate.
+       A plugin folder copied into a ChaosGate clone (plugins\ or examples\) gets the clone's own Directory.Build.props
+       instead, and finds the framework two folders up. -->
+  <PropertyGroup>
+    <ChaosGateRepo Condition="'$(ChaosGateRepo)' == '' And Exists('$(MSBuildThisFileDirectory)..\ChaosGate\framework\ChaosGate.Framework')">$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\ChaosGate'))</ChaosGateRepo>
+    <ChaosGateRepo Condition="'$(ChaosGateRepo)' == ''">$(USERPROFILE)\Documents\GitHub\ChaosGate</ChaosGateRepo>
+    <PathMap>$(MSBuildThisFileDirectory)=/</PathMap>
+    <Deterministic>true</Deterministic>
+    <DebugType>none</DebugType>
+    <IncludeSourceRevisionInInformationalVersion>false</IncludeSourceRevisionInInformationalVersion>
+  </PropertyGroup>
+
+</Project>

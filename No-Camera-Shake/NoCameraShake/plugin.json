@@ -1,0 +1,14 @@
+{
+  "InternalName": "NoCameraShake",
+  "Name": "No Camera Shake",
+  "Author": "edelarrow",
+  "Version": "1.0.0",
+  "Description": "Stops the camera from shaking.",
+  "Assembly": "NoCameraShake.dll",
+  "Tags": [
+    "camera",
+    "qol"
+  ],
+  "ApiLevel": 9,
+  "Changelog": "1.0.0: first version."
+}

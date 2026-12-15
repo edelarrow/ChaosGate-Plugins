@@ -1,0 +1,17 @@
+<Project>
+
+  <!-- With -p:ChaosGateFramework, the plugin builds against that ChaosGate.Framework.dll instead of the framework project.
+       Private="false" keeps the framework from being copied next to the plugin. -->
+  <ItemGroup Condition="'$(ChaosGateFramework)' != ''">
+    <ProjectReference Remove="$(ChaosGateRepo)\framework\ChaosGate.Framework\ChaosGate.Framework.csproj" />
+    <Reference Include="ChaosGate.Framework" HintPath="$(ChaosGateFramework)" Private="false" />
+  </ItemGroup>
+
+  <Target Name="NeedChaosGate" BeforeTargets="ResolveProjectReferences;ResolveAssemblyReferences">
+    <Error Condition="'$(ChaosGateFramework)' != '' And !Exists('$(ChaosGateFramework)')"
+           Text="ChaosGateFramework names $(ChaosGateFramework), which does not exist. Give the full path of ChaosGate.Framework.dll." />
+    <Error Condition="'$(ChaosGateFramework)' == '' And !Exists('$(ChaosGateRepo)\framework\ChaosGate.Framework\ChaosGate.Framework.csproj')"
+           Text="ChaosGate's framework was not found. Clone https://github.com/dotChaosGate/ChaosGate next to this repository or into Documents\GitHub\ChaosGate, or build with -p:ChaosGateRepo=&lt;your clone&gt; or -p:ChaosGateFramework=&lt;full path of ChaosGate.Framework.dll&gt;." />
+  </Target>
+
+</Project>
