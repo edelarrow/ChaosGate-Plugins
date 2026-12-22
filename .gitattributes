@@ -1,2 +1,4 @@
 # Auto detect text files and perform LF normalization
 * text=auto
+# Plugin zips are served byte for byte: manifest.json lists their size and SHA-256.
+*.zip binary

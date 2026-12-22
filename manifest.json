@@ -1,0 +1,47 @@
+{
+  "Format": 1,
+  "Plugins": [
+    {
+      "InternalName": "NoScreenFlash",
+      "Name": "No Screen Flash",
+      "Author": "edelarrow",
+      "Version": "1.3.1",
+      "ApiLevel": 9,
+      "Description": "Stops the negative-colour flashes, static and double image when you die and at the boss door, the TV switch-off when you die, and the double image and white or yellow screen flashes in fights.",
+      "Changelog": "1.3.1: works with game version v0.1.825a. 1.3.0: can also stop the white screen flashes from skills, spells and other effects, and the pale yellow flash from spells, both on by default. 1.2.0: can also stop the white flash and the squeeze as the screen switches off when you die, and the double image in fights; the double image is now stopped by default, also if you had it off. 1.1.0: can also stop the static (flickering stripes), on by default. 1.0.0: first version.",
+      "Tags": ["accessibility", "qol"],
+      "Clients": ["v0.1.825a"],
+      "DownloadUrl": "https://raw.githubusercontent.com/edelarrow/ChaosGate-Plugins/main/plugins/NoScreenFlash-1.3.1.zip",
+      "Size": 15955,
+      "Sha256": "c6809bd746b2a84e0c22bbad3ec995f419ab084b6e9a08b9ce6f5dac3f19b4e0"
+    },
+    {
+      "InternalName": "BuffTimers",
+      "Name": "Buff Timers",
+      "Author": "edelarrow",
+      "Version": "0.2.0",
+      "ApiLevel": 3,
+      "Description": "Shows how many seconds are left on each buff, in place of the bar under its icon, for you and your party.",
+      "Changelog": "0.2.0: measured lengths are saved within seconds, also when the game is closed in the middle of a buff, and are listed by name in the settings; up to 8 for each buff. 0.1.0: first test version.",
+      "Tags": ["hud", "qol"],
+      "Clients": ["v0.1.825a"],
+      "DownloadUrl": "https://raw.githubusercontent.com/edelarrow/ChaosGate-Plugins/main/plugins/BuffTimers-0.2.0.zip",
+      "Size": 18514,
+      "Sha256": "a18a40c4a0d55a5775a0e538c1e8ca8e01253a31008b6bac9028a75aee45d6f5"
+    },
+    {
+      "InternalName": "MoveAnything",
+      "Name": "MoveAnything",
+      "Author": "edelarrow",
+      "Version": "1.1.0",
+      "ApiLevel": 9,
+      "Description": "Move the whole HUD and chat: drag parts where you want them, resize or hide them, snap or center them, and choose which way the party's panels go, with their buffs beside them if you like. Everything you move stays on screen. F8 starts editing. Was HUD Layout.",
+      "Changelog": "1.1.0: with the party's panels going up or down, each panel's buffs can go to its right or left instead of above it, with as many in a row as you choose. 1.0.0: HUD Layout under a new name; its layout is taken over. New: the chat typing line and speech bubbles can be moved or hidden too, besides the chat box; the party's status panels can go right, left, up or down, with your own first; parts dragged off the screen come back, and a button checks them all; parts snap to the screen's edges and middle, to each other and to a grid; buttons center them or put them at an edge; the arrow keys move them pixel by pixel.",
+      "Tags": ["hud", "chat", "layout"],
+      "Clients": ["v0.1.753a", "v0.1.758a", "v0.1.825a"],
+      "DownloadUrl": "https://raw.githubusercontent.com/edelarrow/ChaosGate-Plugins/main/plugins/MoveAnything-1.1.0.zip",
+      "Size": 47372,
+      "Sha256": "ca1a0b156e230a490374aae678fbb951eed7eae259908c8d4c3ca9c4f30015db"
+    }
+  ]
+}
