@@ -19,15 +19,15 @@
       "InternalName": "BuffTimers",
       "Name": "Buff Timers",
       "Author": "edelarrow",
-      "Version": "0.3.1",
-      "ApiLevel": 3,
+      "Version": "0.3.3",
+      "ApiLevel": 14,
       "Description": "Shows how many seconds are left on each buff, in place of the bar under its icon, for you and your party.",
-      "Changelog": "0.3.1: the numbers are on Custom HUD's buff icons also while the game's own party panels are visible, and fit Custom HUD 0.16 and 0.17: both themes, icons above, below or in the name bar, and the icon size. 0.3.0: works with ChaosGate's Custom HUD, which switches the game's own party panels off: buffs are still measured, and the numbers are on its buff icons. 0.2.0: measured lengths are saved within seconds, also when the game is closed in the middle of a buff, and are listed by name in the settings; up to 8 for each buff. 0.1.0: first test version.",
+      "Changelog": "0.3.3: Custom HUD's own bars are really gone with \"Keep the bars under them\" off; 0.3.2 had the game's field and town HUDs mixed up. buff-log.txt says whether they are hidden, and why not when they can't be. 0.3.2: \"Keep the bars under them\" now works on Custom HUD too: off, its own bars are gone, by holding off what tells the HUD that the game's Buff Timers option is on (your setting in the game's Options stays as it is). \"Bottom of the icon\" is really at the bottom, there are places above and below the icon, and sliders to nudge the numbers. The same length is no longer listed twice when a party gets a buff together. Needs ChaosGate 0.8.25. 0.3.1: the numbers are on Custom HUD's buff icons also while the game's own party panels are visible, and fit Custom HUD 0.16 and 0.17: both themes, icons above, below or in the name bar, and the icon size. 0.3.0: works with ChaosGate's Custom HUD, which switches the game's own party panels off: buffs are still measured, and the numbers are on its buff icons. 0.2.0: measured lengths are saved within seconds, also when the game is closed in the middle of a buff, and are listed by name in the settings; up to 8 for each buff. 0.1.0: first test version.",
       "Tags": ["hud", "qol"],
       "Clients": ["v0.1.825a"],
-      "DownloadUrl": "https://raw.githubusercontent.com/edelarrow/ChaosGate-Plugins/main/plugins/BuffTimers-0.3.1.zip",
-      "Size": 32235,
-      "Sha256": "90d2e1bbc4942d0bf66e8273a0ea4e4206dbfbab80f6c69c15e813df5d6a1c89"
+      "DownloadUrl": "https://raw.githubusercontent.com/edelarrow/ChaosGate-Plugins/main/plugins/BuffTimers-0.3.3.zip",
+      "Size": 37681,
+      "Sha256": "7f62c97c2f62a7cf0e3ace7ecd93f505efa5f09d23eb1aa68c51b1939fbea7d4"
     },
     {
       "InternalName": "MoveAnything",

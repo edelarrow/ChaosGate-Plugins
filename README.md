@@ -36,7 +36,7 @@ Uninstall it first, leaving "Delete its settings too" unticked so your settings 
 | Plugin | Version | What it does | Game versions |
 |---|---|---|---|
 | No Screen Flash | 1.4.0 | Stops the negative-colour flashes, static and double image when you die and at the boss door, the TV switch-off when you die, the double image and white or yellow screen flashes in fights, and the lightning in stormy fields. | v0.1.825a |
-| Buff Timers | 0.3.1 | Shows how many seconds are left on each buff, in place of the bar under its icon, for you and your party. | v0.1.825a |
+| Buff Timers | 0.3.3 | Shows how many seconds are left on each buff, in place of the bar under its icon, for you and your party. | v0.1.825a |
 | MoveAnything | 1.1.0 | Move the whole HUD and chat: drag parts where you want them, resize or hide them, snap or center them, and choose which way the party's panels go, with their buffs beside them if you like. Everything you move stays on screen. F8 starts editing. Was HUD Layout. | v0.1.753a, v0.1.758a, v0.1.825a |
 <!-- /plugins -->
 
@@ -47,7 +47,8 @@ in stormy fields; the rain and the thunder's sound stay.
 works them out from how fast each bar falls. The first time it sees a buff, the bar stays until the plugin knows; after
 that, the number is there from the start. Debuffs have no timer, because the server sends nothing for them. It keeps a
 log of the buffs it measured, `buff-log.txt`, in its settings folder on your PC; party members are only numbered in it.
-From 0.3.1 it also works with ChaosGate's Custom HUD (0.15 to 0.17), with the numbers on its buff icons.
+It also works with ChaosGate's Custom HUD (0.15 to 0.17), with the numbers on its buff icons. From 0.3.3, unticking
+"Keep the bars under them" hides Custom HUD's own bars too.
 
 **MoveAnything** changes nothing until you move something. Drag a part of the HUD with the mouse, or press F8 to edit
 everything on screen. Don't use it together with ChaosGate's Custom HUD, which replaces the game's HUD, or with the older
