@@ -35,17 +35,19 @@ Uninstall it first, leaving "Delete its settings too" unticked so your settings 
 <!-- plugins: written by Publish-PluginRepo.ps1 -->
 | Plugin | Version | What it does | Game versions |
 |---|---|---|---|
-| No Screen Flash | 1.3.1 | Stops the negative-colour flashes, static and double image when you die and at the boss door, the TV switch-off when you die, and the double image and white or yellow screen flashes in fights. | v0.1.825a |
-| Buff Timers | 0.2.0 | Shows how many seconds are left on each buff, in place of the bar under its icon, for you and your party. | v0.1.825a |
+| No Screen Flash | 1.4.0 | Stops the negative-colour flashes, static and double image when you die and at the boss door, the TV switch-off when you die, the double image and white or yellow screen flashes in fights, and the lightning in stormy fields. | v0.1.825a |
+| Buff Timers | 0.3.1 | Shows how many seconds are left on each buff, in place of the bar under its icon, for you and your party. | v0.1.825a |
 | MoveAnything | 1.1.0 | Move the whole HUD and chat: drag parts where you want them, resize or hide them, snap or center them, and choose which way the party's panels go, with their buffs beside them if you like. Everything you move stays on screen. F8 starts editing. Was HUD Layout. | v0.1.753a, v0.1.758a, v0.1.825a |
 <!-- /plugins -->
 
-**No Screen Flash** has a box for each effect in its settings. All are on at first.
+**No Screen Flash** has a box for each effect in its settings. All are on at first. From 1.4.0 it also stops the lightning
+in stormy fields; the rain and the thunder's sound stay.
 
 **Buff Timers** needs the game's own "Buff Timers" option to be on. The server never sends the seconds, so the plugin
 works them out from how fast each bar falls. The first time it sees a buff, the bar stays until the plugin knows; after
 that, the number is there from the start. Debuffs have no timer, because the server sends nothing for them. It keeps a
 log of the buffs it measured, `buff-log.txt`, in its settings folder on your PC; party members are only numbered in it.
+From 0.3.1 it also works with ChaosGate's Custom HUD (0.15 to 0.17), with the numbers on its buff icons.
 
 **MoveAnything** changes nothing until you move something. Drag a part of the HUD with the mouse, or press F8 to edit
 everything on screen. Don't use it together with ChaosGate's Custom HUD, which replaces the game's HUD, or with the older
@@ -54,5 +56,6 @@ HUD Layout and Move Chat, which it replaces. It takes over HUD Layout's settings
 ## What's in this repository
 
 - `manifest.json`: the list ChaosGate reads.
-- `plugins/`: the plugin zips the list points to. A published zip never changes; each new version gets a new zip.
+- `plugins/`: the plugin zips the list points to. Only the newest version of each plugin is here; a new
+  version gets a new zip, and the old one is removed.
 - `No-Camera-Shake/`: No Camera Shake's source and build.
